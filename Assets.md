@@ -1,4 +1,4 @@
 
 https://kenney.nl/
-Itch.io
-opengameart.org
+[Itch.io](https://itch.io/game-assets)
+[opengameart.org](https://opengameart.org/)
