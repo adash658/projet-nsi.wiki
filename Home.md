@@ -1,4 +1,7 @@
 Welcome to the projet-nsi wiki!
 post apocalypse, reveil -> perte mémoire -> camp survivants 
-undertale-like surtt pour visuels -> dialogues npc + bossfights 
+undertale-like surtt pour visuels -> dialogues npc + bossfights
+perso connu depuis le début -> boss fin
+database avec interractions précédentes qui influent sur futur , syst réputation 
+  
 
