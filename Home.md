@@ -1,4 +1,4 @@
-Welcome to the projet-nsi wiki! "\n"
+Welcome to the projet-nsi wiki! 
 post apocalypse, reveil -> perte mémoire -> camp survivants/ forêt 
 undertale-like surtt pour dialogues/artstyle -> dialogues npc + bossfights
 perso connu depuis le début -> boss fin
